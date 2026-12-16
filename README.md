@@ -1,19 +1,27 @@
-# Ashwin Vijayakumar
+# Hey, I'm Ashwin
 
-I study CS at Georgia Tech and build the systems underneath AI models: the servers that run them, the loops that train them, and the sandboxes their agents work in. SWE intern at **AWS** (Fall 2026) and **Databricks** (Summer 2027).
+I study CS at Georgia Tech, with a focus on AI and networked systems and a minor in fintech. I like working on the layer underneath AI products: making models run fast, training them without leaving GPUs idle, and giving agents a safe place to run code.
 
-This is the kind of problem I like. Same twelve requests, same GPU, different scheduler:
+**Where I've been**
 
-<a href="https://github.com/ashwinvijayakumar24/llm_serving_layer">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/batching_dark.svg">
-  <img alt="Animation of twelve requests on a GPU with four slots. Static batching waits for the slowest request in each group and takes 21 steps. Continuous batching refills a slot as soon as it frees up and takes 13." src="assets/batching_light.svg">
-</picture>
-</a>
+- **Databricks**: incoming software engineer intern, Summer 2027, working on AI infrastructure in San Francisco
+- **AWS**: software engineer intern, Fall 2026, in Seattle. I redesigned how a slow reporting system stores and queries its data, and reports that took minutes now take seconds
+- **[Noesis](https://github.com/ashwinvijayakumar24/noesis)**: founder, December 2025 to August 2026. We built an AI reviewer for research papers, onboarded 30+ researchers across 3 universities and raised $10k. It's paused now, and the code is open
+- **Open source**: I tracked down a [metrics bug in SGLang](https://github.com/sgl-project/sglang/issues/58599), one of the main open-source LLM servers
 
-## Guess first, then click
+**What I'm into**
 
-Six projects, one question each.
+- **LLM inference and GPU performance.** I wrote a Llama engine from scratch, then a server on top of it, mostly to find out why vLLM is so much faster
+- **Distributed systems**, especially the parts that have to survive machines dying
+- **Reinforcement learning infrastructure**, where the hard part is often keeping every GPU busy
+- **Markets and low-latency code**, which is how I ended up building a stock exchange in C++
+- **Startups**, through CREATE-X and Startup Exchange at Tech
+
+Away from work it's intramural soccer, poker and fantasy football. That last one leaked into my repos: there's a [draft assistant](https://github.com/ashwinvijayakumar24/fantasy-football-bot) for my league and a [small Llama fine-tuned to read NFL plays](https://github.com/ashwinvijayakumar24/lora_finetuning_nfl).
+
+## The pinned repos, as a quiz
+
+Each one had a problem worth telling you about. Take a guess, then click.
 
 <details>
 <summary><b>1.</b> My LLM server was slow, so I profiled an H200 while it generated text. How much of each step was the GPU idle? <i>7%, 25% or 57%?</i></summary>
@@ -63,8 +71,4 @@ Six projects, one question each.
 → [**llm_inference_engine**](https://github.com/ashwinvijayakumar24/llm_inference_engine): Llama 3.2 1B from scratch, with the forward pass, KV cache, quantization and kernel written by hand. It runs underneath the serving layer in question 1.
 </details>
 
-## Smaller things
-
-Some of my other repos are about football. I [fine-tuned a small Llama on NFL play-by-play](https://github.com/ashwinvijayakumar24/lora_finetuning_nfl) and wrote a [draft assistant](https://github.com/ashwinvijayakumar24/fantasy-football-bot) for my fantasy league. I also [profiled where reinforcement learning time goes](https://github.com/ashwinvijayakumar24/grpo-rollout-profiling), and expected the wrong half of the loop to be slow.
-
-[LinkedIn](https://www.linkedin.com/in/24ashwinv)
+Say hi on [LinkedIn](https://www.linkedin.com/in/24ashwinv).
