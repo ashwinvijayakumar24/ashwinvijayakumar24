@@ -6,7 +6,7 @@ I study CS at Georgia Tech, with a focus on AI and networked systems and a minor
 
 - **Databricks**: incoming software engineer intern, Summer 2027, working on AI infrastructure in San Francisco
 - **AWS**: software engineer intern, Fall 2026, in Seattle. I redesigned how a slow reporting system stores and queries its data, and reports that took minutes now take seconds
-- **[Noesis](https://github.com/ashwinvijayakumar24/noesis)**: founder, December 2025 to August 2026. We built an AI reviewer for research papers, onboarded 30+ researchers across 3 universities and raised $10k. It's paused now, and the code is open
+- **[Noesis](https://github.com/ashwinvijayakumar24/noesis)**: founder, December 2025 to August 2026. We built an AI reviewer for research papers, onboarded 30+ researchers across 3 universities and received $10k in funding. It's paused now, and the code is open
 - **Open source**: I tracked down a [metrics bug in SGLang](https://github.com/sgl-project/sglang/issues/58599), one of the main open-source LLM servers
 
 **What I'm into**
